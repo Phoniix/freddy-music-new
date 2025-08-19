@@ -1,0 +1,87 @@
+/* styles.css */
+
+/* Full background image */
+.background {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("/src/main/resources/static/images/landing-page/landing-bg.jpg") no-repeat center center/cover;
+  filter: blur(6px); /* slight blur */
+  z-index: -1;
+}
+
+/* Overlay container for cards */
+.overlay {
+  margin-top: 200px;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem; /* spacing between cards */
+}
+
+/* Card wrapper */
+.card {
+  width: 175px;
+  height: 75px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 255, 200, 0.7),   /* glow layer 1 */
+              0 0 20px rgba(0, 255, 200, 0.5),   /* glow layer 2 */
+              0 0 40px rgba(255, 100, 0, 0.7);   /* dirty orange glow */
+  border: 2px solid cyan; /* neon edge */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+  background: rgba(0,0,0,0.4); /* dark overlay so neon pops */
+  backdrop-filter: blur(6px);
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0, 255, 200, 0.9),
+              0 0 30px rgba(0, 255, 200, 0.6),
+              0 0 60px rgba(255, 100, 0, 0.9);
+}
+
+/* Pseudo-element background */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.8;
+  filter: blur(2px); /* blur only background */
+  z-index: 0;
+}
+
+/* Text stays above */
+.card span {
+  position: relative;
+  color: var(--text-color-white-100);
+  background-color: var(--background-color-60);
+  backdrop-filter: blur(2px);
+  padding: 5px;
+  border-radius: var(--border-radius-s);
+  z-index: 1;
+}
+
+/* Different backgrounds per card */
+.card:nth-child(1)::before {
+  background-image: url("/src/main/resources/static/images/landing-page/landing-page-btn-bg.gif");
+  border-radius: var(--border-radius-s);
+}
+.card:nth-child(2)::before {
+  background-image: url("/src/main/resources/static/images/landing-page/landing-page-btn-bg.gif");
+  border-radius: var(--border-radius-s);
+}
+.card:nth-child(3)::before {
+  background-image: url("/src/main/resources/static/images/landing-page/landing-page-btn-bg.gif");
+  border-radius: var(--border-radius-s);
+}

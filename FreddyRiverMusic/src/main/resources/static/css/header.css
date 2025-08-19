@@ -1,0 +1,179 @@
+/* ----------------------------- Global Variables That Can be Used Across CSS Files ----------------------------- */
+/* ----------------------------- Colors, Font Weights, Border Radius, and Site Max Width Variables --------------
+
+    --background-color-100
+    --background-color-80
+    --background-color-60
+    --background-color-40
+    --background-color-20
+
+    --alt-background-color-100
+    --alt-background-color-80
+    --alt-background-color-60
+    --alt-background-color-40
+    --alt-background-color-20
+
+    --replacement-background-color-100
+    --replacement-background-color-80
+    --replacement-background-color-60
+    --replacement-background-color-40
+    --replacement-background-color-20
+
+    --primary-color-100
+    --primary-color-80
+    --primary-color-60
+    --primary-color-40
+    --primary-color-20
+
+    --logo-color-100
+    --logo-color-80
+    --logo-color-60
+    --logo-color-40
+    --logo-color-20
+
+    --secondary-color-100
+    --secondary-color-80
+    --secondary-color-60
+    --secondary-color-40
+    --secondary-color-20
+
+    --highlight-color-100
+    --highlight-color-80
+    --highlight-color-60
+    --highlight-color-40
+    --highlight-color-20
+
+    --accent-color-100
+    --accent-color-80
+    --accent-color-60
+    --accent-color-40
+    --accent-color-20
+
+    --text-color-white-100
+    --text-color-white-80
+    --text-color-white-60
+    --text-color-white-40
+    --text-color-white-20
+
+    --subtext-color-gray-100
+    --subtext-color-gray-80
+    --subtext-color-gray-60
+    --subtext-color-gray-40
+    --subtext-color-gray-20
+
+    --font-weight-normal
+    --font-weight-medium
+    --font-weight-semibold
+    --font-weight-bold
+
+    --border-radius-s
+    --border-radius-m
+    --border-radius-l
+    --border-radius-circle
+
+    --site-max-width
+*/
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background: none;
+    background-color: var(--text-color-white-40);
+    backdrop-filter: blur(5px);
+} 
+
+.navbar-links .active {
+  border-bottom: 2px solid var(--highlight-color); /* Or any style you want */
+  font-weight: bold;
+  color: var(--text-color-white-100); /* Customize this */
+}
+
+.header-content {
+    max-width: 95vw;    
+    margin: 0 auto;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo styles */
+.logo-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: var(--font-size-m);
+    border: 2px solid transparent; /* Default border */
+    backdrop-filter: blur(3px);
+    transition: all 0.3s ease;
+    border-radius: var(--border-radius-s);
+    margin-right: 2rem;
+}
+
+.logo-link img {
+    height: 60px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+    transition: all 0.3s ease;
+}
+
+.logo-link:hover {
+    transform: scale(1.01);
+}
+
+ 
+.login-btn {
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-s);
+  text-decoration: none;
+  padding: 8px 16px;
+  color: var(--logo-color-100);
+  background-color: var(--primary-color-80);
+  border: 2px solid transparent;
+  border-radius: var(--border-radius-l);
+  display: inline-block;
+  backdrop-filter: blur(3px);
+  transition: all 0.3s ease;
+  box-shadow: -2px 2px 5px rgba(0, 0, 0, 0.1);
+  margin-left: 8rem;
+  margin-right: 3rem;
+}
+
+.login-btn:hover {
+  background-color: var(--replacement-background-color-20);
+  color: var(--primary-color-100);
+  border: 2px solid var(--primary-color-60);
+  transform: scale(1.05);
+}
+
+/* Navigation links */
+header nav a {
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-s);
+    text-decoration: none;
+    padding: 12px 24px; /* Added horizontal spacing for better button shape */
+    color: var(--logo-color-100);
+    background-color: var(--accent-color-40);
+    border-radius: var(--border-radius-l);
+    display: inline-block; /* Ensures transform and padding work as expected */
+    transform: scale(1);   /* Better syntax */
+    backdrop-filter: blur(3px);
+    box-shadow: -2px 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    transition: 0.3s ease;
+}
+
+header nav a:hover {
+    background-color: var(--text-color-white-100);
+    color: var(--primary-color-100);
+    transform: scale(1.05); /* Slightly enlarge on hover */
+}
