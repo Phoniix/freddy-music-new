@@ -92,6 +92,7 @@
 }
 html, body {
     height: 100%;
+    flex-direction: column;
     margin: var(--header-height) var(--site-sides-margin);
     box-sizing: border-box;
     font-family: 'Urbanist', sans-serif;

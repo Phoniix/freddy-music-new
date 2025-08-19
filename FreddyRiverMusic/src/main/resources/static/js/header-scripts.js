@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
   const headerTarget = document.getElementById('header-placeholder');
-  let headerFilePath = 'fragments/header.html';
+  let headerFilePath = '/src/main/resources/static/fragments/header.html';
 
   if (headerTarget) {
     fetch(headerFilePath)
